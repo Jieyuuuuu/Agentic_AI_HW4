@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.env
+.DS_Store
+# By default keep ncu_regulations.db for submission; uncomment to exclude
+# ncu_regulations.db
+# ncu_regulations.db
+check.py
+benchmark_data_ta.json
+venv/
+.venv/
+build_kg_answer.py
+query_system_answer.py
+hf_model_cache/
+archive/
+*.log
+auto_test_full.log
+auto_test_final.log
+.vscode/
+.idea/
